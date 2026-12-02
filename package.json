@@ -16,13 +16,13 @@
   "devDependencies": {
     "@jest/globals": "^30.5.2",
     "@types/jest": "^30.0.0",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/yargs": "^17.0.35",
     "@typescript/native": "npm:typescript@^7.0.2",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "pino": "^10.4.0",
     "ts-jest": "^29.4.15",
     "tsx": "^4.23.15",
@@ -32,5 +32,5 @@
   "engines": {
     "node": ">=24"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.25.1"
 }
