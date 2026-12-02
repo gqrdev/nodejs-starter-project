@@ -16,7 +16,15 @@
       "onAutoForward": "notify"
     }
   },
-  "postCreateCommand": "corepack enable && if [ -f pnpm-lock.yaml ]; then pnpm install --frozen-lockfile; else pnpm install; fi",
+  "containerEnv": {
+    "COREPACK_ENABLE_DOWNLOAD_PROMPT": "0"
+  },
+
+  "postCreateCommand": [
+    "sh",
+    "-c",
+    "corepack enable && corepack prepare pnpm@latest --activate && pnpm install --no-frozen-lockfile"
+  ],
   "customizations": {
     "vscode": {
       "extensions": [
